@@ -3,9 +3,9 @@ DESCRIPTION=UI for Icinga DB
 EAPI=8
 HOMEPAGE=https://icinga.com/docs/icinga-db-web/
 IUSE=php_targets_php8-2 php_targets_php8-3 php_targets_php8-4 php_targets_php8-5
-KEYWORDS=~amd64 ~arm64
+KEYWORDS=amd64 arm64
 LICENSE=GPL-2
 RDEPEND=>=dev-libs/icinga-php-library-0.20.0 >=dev-libs/icinga-php-thirdparty-0.15.0 >=www-apps/icingaweb2-2.9.0 php_targets_php8-2? ( dev-lang/php:8.2[curl,xml] ) php_targets_php8-3? ( dev-lang/php:8.3[curl,xml] ) php_targets_php8-4? ( dev-lang/php:8.4[curl,xml] ) php_targets_php8-5? ( dev-lang/php:8.5[curl,xml] )
 SLOT=0
 SRC_URI=https://github.com/Icinga/icingadb-web/archive/refs/tags/v1.5.0.tar.gz -> icingadb-web-1.5.0.tar.gz
-_md5_=64b96450ea9ee3d352159bbb7cf74400
+_md5_=3ef9a598f9f4cb610c3a0955fd31453c
